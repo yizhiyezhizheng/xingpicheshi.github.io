@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            font-family:"kaiti";
+        }
+        .biaoti{
+            position:relative;
+            text-align:center;
+            top:20px;
+        }
+        .biaoti img{
+            position:relative;
+            top:-120px;
+            z-index:-1;
+            width:1000px;
+            height:auto;
+        }
+        .biaoti h2{
+            font-size:23px;
+            position:relative;
+            top:-300px;
+            line-height:30px;
+        }
+        .nz1{
+            float:left;
+            width:201px;
+            height:auto;
+            position:relative;
+            top:-495px;
+        }
+        .nz2{
+            float:right;
+            width:201px;
+            height:auto;
+            position:relative;
+            top:-495px;
+        }
+        #person{
+            float:right;
+            position:relative;
+            height:auto;
+            width:201px;
+            top:-250px;
+            right:400px;
+        }
+        #cheshi1{
+            float:right;
+            width:200px;
+            height:210px;
+            position:relative;
+            top:-260px;
+            right:750px;
+        }
+        #cheshi2{
+            float:right;
+            width:200px;
+            height:210px;
+            position:relative;
+            top:-260px;
+            right:750px;
+        }
+        #cheshi3{
+            float:right;
+            width:200px;
+            height:210px;
+            position:relative;
+            top:-260px;
+            right:750px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘的相亲网站</title>
+</head>
+<body>
+    <div class="top">
+        <div class="biaoti">
+            <h1 style="text-align:center;position:relative;top:-35px">神秘的相亲网站</h1>
+            <img src="屏幕截图 2025-09-05 202820.png">
+            <h2>寒冬将尽，又到了泫雅易的龟男们繁殖的季节,为解决新生人口过少这一问题，本站推出如下服务</h2>
+            <h2 style="top:-310px;right:400px;color:rgb(239, 42, 71)">
+                <li>个人性癖测验</li>
+                <li>独特个性指导</li>
+                <li>人生规划建议</li>
+            <h2>
+        </div>
+        <img src="屏幕截图 2025-09-06 101307.png" class="nz1">
+        <img src="屏幕截图 2025-09-06 101307.png" class="nz2">
+    </div>
+    <div id="person">
+        <span>用户名： </span>
+        <input type="text" placeholder="请输入内容" id="c"><br>
+        <span>密码： </span>
+        <input type="password" placeholder="请输入密码" id="a"><br>
+        <span>确认密码：</span>
+        <input type="password" placeholder="请再次输入密码" id="b">
+        <button style="position:relative; top:15px ;right:-125px" onclick="dianji()">提交</button>
+        <script>
+            const a1=document.getElementById('a') 
+            const b1=document.getElementById('b') 
+            const c1=document.getElementById('c')
+            function dianji(){
+                if(a1.value!==b1.value){
+                    alert('密码不相同');
+                }
+                else{
+                    alert(c1.value+'欢迎使用本网站');
+                    person.style.display="none";
+                    cheshi.style.display="block";
+                }
+            }
+        </script>
+    </div>
+    <div id="cheshi" style="display:none">
+        <h1 style="text-align:center;position:relative;top:-250px;right:300px;font-size:30px">1.请选出你眼中最美的女人<h1>
+        <img src="屏幕截图 2025-10-04 094131.png" id="cheshi1"></img>
+        <input type="radio"name="1xuanxiang" style="position:relative;right:-135px;top:-60px"value="1">
+        <img src="屏幕截图 2025-08-27 210049.png" id="cheshi1" style="right:190px"></img>
+        <input type="radio"name="1xuanxiang" style="position:relative;right:-465px;top:-60px"value="2">
+        <img src="屏幕截图 2025-10-11 161846.png" id="cheshi1" style="right:-360px"></img>
+        <input type="radio"name="1xuanxiang" style="position:relative;right:-780px;top:-60px"value="3">
+        <!--以上为测试1-->
+        <h1 style="text-align:center;position:relative;top:-60px;right:17px;font-size:30px">2.请选出你最欣赏的作品<h1>
+        <img src="c38666a013782d22564d1e0d772a567c.jpg" id="cheshi2"style="right:150px;top:-50px"></img>
+        <input type="radio"name="2xuanxiang" style="position:relative;right:-135px;top:150px"value="1">
+        <img src="屏幕截图 2025-10-04 105338.png" id="cheshi2" style="right:390px"></img>
+        <input type="radio"name="2xuanxiang" style="position:relative;right:-465px;top:150px"value="2">
+        <img src="屏幕截图 2025-10-11 162619.png" id="cheshi2" style="right:-160px"></img>
+        <input type="radio"name="2xuanxiang" style="position:relative;right:-780px;top:150px"value="3">
+        <!--以上为测试2-->
+        <h1 style="text-align:center;position:relative;top:140px;right:-11px;font-size:30px;white-space:nowrap">3.请选择能激发你性欲的事物<h1></h1>
+        <img src="屏幕截图 2025-10-11 163927.png" id="cheshi3"style="right:350px;top:50px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-135px;top:360px"value="1">
+        <img src="屏幕截图 2025-10-11 164952.png" id="cheshi3" style="right:-212px;top:50px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-475px;top:360px"value="2">
+        <img src="32ac9ba5857bfb4434f205554e19e693.jpg" id="cheshi3" style="right:-760px;top:27px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-805px;top:360px"value="3">
+        <img src="屏幕截图 2025-10-11 193954.png" id="cheshi3"style="right:-250px;top:300px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-55px;top:635px"value="4">
+        <img src="屏幕截图 2025-10-11 194849.png" id="cheshi3" style="right:588px;top:90px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-395px;top:635px"value="5">
+        <img src="屏幕截图 2025-10-11 195520.png" id="cheshi3" style="right:41px;top:92px"></img>
+        <input type="checkbox"name="3xuanxiang" style="position:relative;right:-720px;top:635px"value="6">
+        <!--以上为测试3-->
+        <h1 style="text-align:center;position:relative;top:660px;right:-11px;font-size:30px;white-space:nowrap">您的测试结果为：</h1>
+        <h1 id="biantai" style="display:none;text-align:center;position:relative;top:660px;right:-215px;font-size:30px;white-space:nowrap">赛种变态（你没救了，孩子，听说过污妖王勾中宇的故事吗？他在你面前纯洁地像个处女，<br>看在人类的份上，赶紧找个地方重开吧，不然地球没救了）</h1>
+        <h1 id="huangshe" style="display:none;text-align:center;position:relative;top:660px;right:-215px;font-size:30px;white-space:nowrap">色情达人（没什么丢脸的，毕竟是人之常情，但在以后的日子里，希望你的大头儿子能控制<br>住小头爸爸，不然将处三年以上十年以下有期徒刑）</h1>
+        <h1 id="cunai" style="display:none;text-align:center;position:relative;top:660px;right:-215px;font-size:30px;white-space:nowrap">正常人类（请点击右上角退出键，你和这个神人网站格格不入，希望你能保持这份纯真，<br>不要堕入色孽的陷阱）</h1>
+        <button style="position:relative; top:600px ;right:-900px" onclick="dianji1()" id="tijiao">提交</button>
+
+
+        <script>
+            let biantai1=0;
+            let huangshe1=0;
+            let cunai1=0;
+            const cheshi1=document.querySelectorAll('input[name="1xuanxiang"]')
+            cheshi1.forEach(radio=>{ 
+                radio.addEventListener('change',
+                function(){
+                    if(this.value==='1'){
+                        biantai1=1;
+                        huangshe1=0;
+                        cunai1=0
+                    }
+                    else if(this.value==='2'){
+                        huangshe1=0;
+                        biantai1=0;
+                        cunai1=1;
+                    }
+                    else if(this.value==='3'){
+                        cunai1=0;
+                        biantai1=0;
+                        huangshe1=1;
+                    }
+                })
+            })
+            let biantai2=0;
+            let huangshe2=0;
+            let cunai2=0;
+            const cheshi2=document.querySelectorAll('input[name="2xuanxiang"]')
+            cheshi2.forEach(radio=>{ 
+                radio.addEventListener('change',
+                function(){
+                    if(this.value==='1'){
+                        biantai2=1;
+                        huangshe2=0;
+                        cunai2=0
+                    }
+                    else if(this.value==='2'){
+                        huangshe2=1;
+                        biantai2=0;
+                        cunai2=0
+                    }
+                    else if(this.value==='3'){
+                        cunai2=1;
+                        biantai2=0;
+                        huangshe2=0;
+                    }
+                })
+            })
+            let biantai3=0;
+            let huangshe3=0;
+            let cunai3=0;
+            let biantai4=0;
+            let huangshe4=0;
+            let cunai4=0;
+            const cheshi3=document.querySelectorAll('input[name="3xuanxiang"]')
+            cheshi3.forEach(checkbox=>{ 
+                checkbox.addEventListener('change',
+                function(){
+                    if(this.value==='1'){
+                        biantai3=this.checked ? 1:0;
+                    }
+                    if(this.value==='2'){
+                        cunai3=this.checked ? 1:0;
+                    }
+                    if(this.value==='3'){
+                        biantai4=this.checked ? 1:0;
+                    }
+                    if(this.value==='4'){
+                        cunai4=this.checked ? 1:0;
+                    }
+                    if(this.value==='5'){
+                        huangshe3=this.checked ? 1:0;
+                    }
+                    if(this.value==='6'){
+                        huangshe4=this.checked ? 1:0;
+                    }
+                })
+            })
+            let biantai=0;
+            let cunai=0;
+            let huangshe=0;
+            function dianji1(){
+                biantai=biantai1+biantai2+biantai3+biantai4;
+                cunai=cunai1+cunai2+cunai3+cunai4;
+                huangshe=huangshe1+huangshe2+huangshe3+huangshe4;
+                if(biantai>cunai){
+                    if(biantai>huangshe){
+                        document.getElementById('biantai').style.display="block";
+                        document.getElementById('tijiao').style.display="none";
+                    }
+                    else{
+                        document.getElementById('huangshe').style.display="block";
+                        document.getElementById('tijiao').style.display="none";
+                    }
+                }
+                else{
+                    if(cunai>huangshe){
+                        document.getElementById('cunai').style.display="block";
+                        document.getElementById('tijiao').style.display="none";
+                    }
+                    else{
+                        document.getElementById('huangshe').style.display="block";
+                        document.getElementById('tijiao').style.display="none";
+                    }
+                }
+            }
+        </script>
+    </div>
+</body>
+</html>
